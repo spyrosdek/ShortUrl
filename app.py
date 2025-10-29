@@ -149,11 +149,7 @@ def main():
 
         st.markdown("<br>", unsafe_allow_html=True)
 
-        # Create two columns for button and stats
-        btn_col1, btn_col2 = st.columns([3, 1])
-
-        with btn_col1:
-            shorten_button = st.button("✨ Shorten URL", use_container_width=True)
+        shorten_button = st.button("✨ Shorten URL", use_container_width=True)
 
         # Handle URL shortening
         if shorten_button:
